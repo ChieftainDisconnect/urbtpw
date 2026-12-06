@@ -1,0 +1,16 @@
+{
+  "name": "weyachain-apps",
+  "private": true,
+  "description": "Tests of the WeyaChain web apps",
+  "license": "AGPL-3.0-only",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/onurislam/weyaChain.git"
+  },
+  "type": "module",
+  "scripts": {
+    "test": "node --test \"tests/web/*.test.js\" && npm run check:apps",
+    "check:apps": "node scripts/check-apps.mjs",
+    "test:api-transfer": "node tests/web/api-transfer-smoke.js"
+  }
+}
