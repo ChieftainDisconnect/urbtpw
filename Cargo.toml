@@ -21,7 +21,7 @@ num-bigint = "0.4"
 maxminddb = "0.34.1"
 rand = "0.8"
 redb = "5.0.1"
-snow = "0.9"
+snow = "0.10"
 
 [features]
 # What each WebAssembly module exports, see scripts/build-wasm.sh.
